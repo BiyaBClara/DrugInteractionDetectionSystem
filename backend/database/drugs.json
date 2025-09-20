@@ -1,0 +1,104 @@
+{
+  "drugs": [
+    {
+      "id": "aspirin_001",
+      "name": "Aspirin",
+      "generic_name": "acetylsalicylic acid",
+      "category": "NSAID",
+      "description": "Non-steroidal anti-inflammatory drug used for pain relief and cardiovascular protection",
+      "side_effects": ["stomach irritation", "bleeding", "tinnitus", "allergic reactions"],
+      "contraindications": ["active bleeding", "severe liver disease", "children under 16 with viral infections"],
+      "age_restrictions": {
+        "min_age": 16,
+        "pediatric_special": "Risk of Reye's syndrome in children under 16 with viral infections",
+        "geriatric_caution": "Increased bleeding risk in patients over 65"
+      },
+      "dosage_forms": ["tablet", "enteric-coated tablet", "powder"],
+      "dosage_info": {
+        "adult": {
+          "pain_relief": "325-650mg every 4-6 hours",
+          "max_daily": "4000mg",
+          "cardiovascular": "75-100mg daily"
+        },
+        "geriatric": {
+          "standard": "Reduce dose by 25-50%",
+          "max_daily": "3000mg"
+        }
+      }
+    },
+    {
+      "id": "warfarin_001",
+      "name": "Warfarin",
+      "generic_name": "warfarin sodium",
+      "category": "Anticoagulant",
+      "description": "Oral anticoagulant used to prevent blood clots",
+      "side_effects": ["bleeding", "skin necrosis", "hair loss", "nausea"],
+      "contraindications": ["active bleeding", "pregnancy", "severe liver disease"],
+      "age_restrictions": {
+        "min_age": 18,
+        "geriatric_caution": "Higher bleeding risk, more frequent monitoring required"
+      },
+      "dosage_forms": ["tablet"],
+      "dosage_info": {
+        "adult": {
+          "initial": "2-5mg daily",
+          "maintenance": "1-10mg daily based on INR",
+          "monitoring": "Regular INR monitoring required"
+        },
+        "geriatric": {
+          "initial": "1-2mg daily",
+          "maintenance": "Lower maintenance doses typically required"
+        }
+      }
+    },
+    {
+      "id": "metformin_001",
+      "name": "Metformin",
+      "generic_name": "metformin hydrochloride",
+      "category": "Antidiabetic",
+      "description": "First-line treatment for type 2 diabetes mellitus",
+      "side_effects": ["nausea", "diarrhea", "metallic taste", "vitamin B12 deficiency"],
+      "contraindications": ["severe kidney disease", "metabolic acidosis", "severe heart failure"],
+      "age_restrictions": {
+        "min_age": 10,
+        "geriatric_caution": "Monitor kidney function closely"
+      },
+      "dosage_forms": ["tablet", "extended-release tablet"],
+      "dosage_info": {
+        "adult": {
+          "initial": "500mg twice daily or 850mg once daily",
+          "maintenance": "1500-2000mg daily in divided doses",
+          "max_daily": "2550mg"
+        },
+        "pediatric": {
+          "initial": "500mg twice daily",
+          "max_daily": "2000mg"
+        }
+      }
+    },
+    {
+      "id": "lisinopril_001",
+      "name": "Lisinopril",
+      "generic_name": "lisinopril",
+      "category": "ACE Inhibitor",
+      "description": "ACE inhibitor used for hypertension and heart failure",
+      "side_effects": ["dry cough", "hyperkalemia", "angioedema", "dizziness"],
+      "contraindications": ["pregnancy", "bilateral renal artery stenosis", "angioedema history"],
+      "age_restrictions": {
+        "min_age": 6,
+        "pregnancy_category": "D - Avoid in pregnancy"
+      },
+      "dosage_forms": ["tablet"],
+      "dosage_info": {
+        "adult": {
+          "hypertension": "10mg once daily, titrate to 20-40mg daily",
+          "heart_failure": "2.5-5mg once daily, titrate up to 35mg daily"
+        },
+        "pediatric": {
+          "initial": "0.07mg/kg once daily",
+          "max_daily": "0.6mg/kg or 40mg daily"
+        }
+      }
+    }
+  ]
+}

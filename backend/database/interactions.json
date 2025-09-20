@@ -1,0 +1,31 @@
+{
+  "interactions": [
+    {
+      "drug1_id": "aspirin_001",
+      "drug2_id": "warfarin_001",
+      "severity": "major",
+      "description": "Aspirin increases the anticoagulant effect of warfarin",
+      "mechanism": "Aspirin inhibits platelet aggregation and may displace warfarin from protein binding sites",
+      "clinical_effect": "Significantly increased bleeding risk",
+      "recommendation": "Monitor INR closely. Consider alternative analgesic. If combination necessary, use lowest effective aspirin dose and increase monitoring frequency."
+    },
+    {
+      "drug1_id": "lisinopril_001",
+      "drug2_id": "aspirin_001",
+      "severity": "moderate",
+      "description": "NSAIDs may reduce the antihypertensive effect of ACE inhibitors",
+      "mechanism": "NSAIDs inhibit prostaglandin synthesis, potentially reducing ACE inhibitor efficacy",
+      "clinical_effect": "Reduced blood pressure control, potential kidney function impairment",
+      "recommendation": "Monitor blood pressure and kidney function. Use lowest effective NSAID dose for shortest duration."
+    },
+    {
+      "drug1_id": "metformin_001",
+      "drug2_id": "lisinopril_001",
+      "severity": "minor",
+      "description": "Generally safe combination with potential benefits",
+      "mechanism": "No significant pharmacokinetic or pharmacodynamic interaction",
+      "clinical_effect": "May provide cardiovascular benefits in diabetic patients",
+      "recommendation": "Continue monitoring kidney function as both drugs are renally eliminated."
+    }
+  ]
+}
